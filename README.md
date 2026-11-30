@@ -10,7 +10,7 @@ Registros dispersos ou incompletos de pedidos, vendas e estoque dificultam o pla
 
  Como o projeto aborda o problema
 
-- Gestão de Projetos** organiza o escopo, o cronograma, o orçamento e o acompanhamento dos riscos do projeto.
-- Análise de Dados** usa Python para validar a base piloto e gerar indicadores de demanda, atendimento de pedidos e estoque.
-- Segurança da Informação** avalia os riscos associados aos dados e propõe controles de acesso e medidas de proteção.
-- Pesquisa Operacional** simula cenários de reposição de produtos em falta e avalia alternativas para atender aos pedidos com menor custo de transporte.
+- Gestão de Projetos: Organiza o escopo, o cronograma, o orçamento e o acompanhamento dos riscos do projeto.
+- Análise de Dados: Usa Python para validar a base piloto e gerar indicadores de demanda, atendimento de pedidos e estoque.
+- Segurança da Informação: Avalia os riscos associados aos dados e propõe controles de acesso e medidas de proteção.
+- Pesquisa Operacional: Simula cenários de reposição de produtos em falta e avalia alternativas para atender aos pedidos com menor custo de transporte.

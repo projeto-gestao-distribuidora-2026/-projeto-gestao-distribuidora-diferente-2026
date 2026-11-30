@@ -1,0 +1,8 @@
+dia,dia_semana,dia_operacional,permite_pedido,permite_recebimento,revisao_compra,inspecao_avaria
+0,domingo,False,False,False,False,False
+1,segunda-feira,True,True,True,True,False
+2,terca-feira,True,True,True,False,False
+3,quarta-feira,True,True,True,False,False
+4,quinta-feira,True,True,True,False,True
+5,sexta-feira,True,True,True,False,False
+6,sabado,True,True,False,False,False

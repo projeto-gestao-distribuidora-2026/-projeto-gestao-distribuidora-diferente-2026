@@ -1,0 +1,5 @@
+/.venv/
+/reproducao/
+/reproducao-*/
+__pycache__/
+.ipynb_checkpoints/

@@ -1,0 +1,141 @@
+{
+  "versao_configuracao": "0.3.1",
+  "versao_regras": "0.2.0",
+  "cenario_id": "base",
+  "natureza_dados": "sinteticos",
+  "periodo": {
+    "data_inicio": "2025-10-01",
+    "data_fim": "2026-03-31",
+    "extremos_inclusivos": true,
+    "fuso_horario": "America/Sao_Paulo"
+  },
+  "aleatoriedade": {
+    "semente": 42,
+    "gerador": "numpy.random.default_rng",
+    "status_semente": "aprovada_pelo_usuario_P01"
+  },
+  "calendario": {
+    "arquivo": "calendario.csv",
+    "ancora_semanal": "2025-09-29",
+    "convencao_dia_semana": "domingo_0_sabado_6",
+    "modelar_feriados": false,
+    "prazo_fornecedor_exclui_dia_emissao": true,
+    "unidade_cobertura": "dias_corridos"
+  },
+  "estoque": {
+    "cobertura_inicial_dias": 21,
+    "arredondamento_quantidade": "para_cima_multiplo_embalagem",
+    "alocacao": "FEFO",
+    "desempate_fefo": [
+      "data_recebimento",
+      "lote_id"
+    ],
+    "permitir_saldo_negativo": false,
+    "bloquear_na_data_validade": true
+  },
+  "reposicao": {
+    "revisao_definida_por": "calendario.revisao_compra",
+    "prazo_definido_por": "fornecedores.prazo_entrega_dias_uteis",
+    "politica": "revisao_periodica_nivel_alvo",
+    "protecao_ate": "recebimento_da_compra_emitida_na_proxima_revisao",
+    "seguranca_dias_corridos": 3,
+    "status_seguranca": "aprovada_pelo_usuario_P02",
+    "considerar_compras_abertas_ate_fim_protecao": true,
+    "excluir_da_posicao_saldo_que_vence_ate_proximo_recebimento": true,
+    "limite_artificial_lotes_por_sku": null
+  },
+  "lotes": {
+    "data_recebimento_iniciais": "2025-09-30",
+    "idade_fabricacao_fracao_validade_min": 0.1,
+    "idade_fabricacao_fracao_validade_max": 0.3,
+    "distribuicao_idade": "uniforme_inteira_entre_teto_min_e_piso_max",
+    "aplicar_idade_em": [
+      "lotes_iniciais",
+      "recebimentos"
+    ],
+    "status_idade": "aprovada_pelo_usuario_P03"
+  },
+  "avaria": {
+    "probabilidade_por_unidade_inspecionada": 0.005,
+    "distribuicao": "binomial",
+    "aplicacoes_por_lote": 1,
+    "inspecao_definida_por": "calendario.inspecao_avaria",
+    "incluir_recebidos_no_dia": true,
+    "incluir_lotes_iniciais": true,
+    "registrar_inspecao_com_perda_zero": true
+  },
+  "pedidos": {
+    "probabilidade_desistencia": 0.02,
+    "numero_skus_distribuicao": "uniforme_inteira_limites_perfil",
+    "selecao_skus": "sequencial_ponderada_sem_reposicao",
+    "peso_selecao": "fator_preferencia * peso_popularidade",
+    "quantidade_base_distribuicao": "uniforme_inteira_limites_perfil",
+    "arredondamento_sazonal": "inteiro_mais_proximo_empate_para_par",
+    "permitir_backorder": false,
+    "permitir_substituicao": false
+  },
+  "demanda_referencia": {
+    "arquivo": "parametros_produtos.csv",
+    "metodo": "expectativa_calendario_e_inclusao_ponderada_sem_reposicao",
+    "dias_denominador": 182,
+    "coluna_dimensionamento": "demanda_media_diaria_un",
+    "coluna_bruta": "demanda_bruta_media_diaria_un",
+    "desistencia_descontada_na_coluna_dimensionamento": true,
+    "descontar_desistencia_novamente_no_dimensionamento": false,
+    "estoque_nao_limita_expectativa": true
+  },
+  "sazonalidade": {
+    "arquivo": "sazonalidade_sku_mes.csv",
+    "aplicacao": "quantidade_base_por_sku_e_mes",
+    "natureza": "hipotese_sintetica_sem_validacao_de_mercado",
+    "usar_arquivo_com_correcao_cha_informada_pelo_usuario": true
+  },
+  "indicadores": {
+    "exposicao_vencimento_janela_dias_corridos": 30,
+    "denominador_zero": "nao_aplicavel",
+    "otif_habilitado": false,
+    "motivo_otif_desabilitado": "A01_contrato_temporal_de_entrega_pendente"
+  },
+  "sensibilidade": {
+    "executar_automaticamente": false,
+    "metodo": "alterar_um_parametro_por_vez",
+    "cobertura_inicial_dias": [
+      14,
+      21,
+      28
+    ],
+    "probabilidade_avaria": [
+      0.002,
+      0.005,
+      0.01
+    ],
+    "avaria_estresse_opcional": 0.02
+  },
+  "arquivos_configuracao": {
+    "clientes": "clientes.csv",
+    "produtos": "produtos.csv",
+    "fornecedores": "fornecedores.csv",
+    "perfis_demanda": "perfis_demanda.csv",
+    "preferencias_clientes": "preferencias_clientes.csv",
+    "parametros_produtos": "parametros_produtos.csv",
+    "calendario": "calendario.csv",
+    "sazonalidade_sku_mes": "sazonalidade_sku_mes.csv"
+  },
+  "controle": {
+    "executar_gerador": false,
+    "status": "configuracoes_validadas_hipoteses_aceitas",
+    "pendencias_hipoteses": [],
+    "etl": "especificar_imperfeicoes_e_formatos_das_origens_antes_da_exportacao_bruta",
+    "nota": "P01, P02 e P03 aprovadas explicitamente pelo usuario nesta conversa. Validacao conjunta concluida. Isto nao autoriza implementar ou executar o gerador. Usar os oito CSVs deste pacote; nomes canonicos sem sufixos de download.",
+    "aceite_hipoteses": {
+      "registro_em": "2026-11-18T02:35:56-03:00",
+      "fonte": "mensagem_usuario_nesta_conversa",
+      "itens": [
+        "P01_semente_42",
+        "P02_seguranca_3_dias_corridos",
+        "P03_idade_lotes_10_a_30_porcento_validade"
+      ],
+      "natureza": "hipoteses_autorizadas_para_teste_nao_comprovadas"
+    }
+  }
+}

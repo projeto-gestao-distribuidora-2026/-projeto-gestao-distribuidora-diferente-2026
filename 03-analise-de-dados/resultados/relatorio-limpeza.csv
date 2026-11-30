@@ -1,0 +1,10 @@
+tabela,linhas_brutas,linhas_tratadas,linhas_quarentena,copias_exatas_removidas,codigos_normalizados,datas_convertidas,valores_monetarios_convertidos,categorias_recuperadas
+pedidos,221,215,4,2,7,427,0,0
+itens_pedido,1274,1272,0,2,7,0,0,0
+lotes,333,331,0,2,7,993,331,0
+itens_venda,1480,1478,0,2,7,0,1478,0
+movimentos_estoque,1858,1856,0,2,7,0,0,0
+compras,331,329,0,2,7,974,329,0
+inspecoes_lotes,331,329,0,2,7,0,0,0
+estoques_diarios,30004,30002,0,2,7,0,0,0
+produtos,17,15,0,2,7,0,30,3

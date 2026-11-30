@@ -1,0 +1,19 @@
+cliente_id,nome_fantasia,segmento,cnpj,perfil_compra,municipio,uf,ativo,dia_semana_pedido,intervalo_compra_semanas,fase_ciclo_semanas,zona_entrega_id
+CLI-001,Café Bruma,CAFETERIA,86.379.402/0001-64,PEQUENO,São Paulo,SP,True,quinta-feira,4,0,R3
+CLI-002,Cerrado Café & Bistrô,CAFETERIA,18.495.931/0001-73,PEQUENO,São Paulo,SP,True,terca-feira,4,2,R1
+CLI-003,Casa Barista Urbano Café,CAFETERIA,25.534.192/0001-47,PEQUENO,São Paulo,SP,True,sexta-feira,4,1,R4
+CLI-004,Café Origem,CAFETERIA,05.641.395/0001-25,PEQUENO,São Paulo,SP,True,segunda-feira,4,3,R2
+CLI-005,Café Raiz,CAFETERIA,76.724.238/0001-21,PEQUENO,São Paulo,SP,True,quarta-feira,4,0,R1
+CLI-006,Vida Natural,LOJA_CONVENIENCIA_NATURAL,46.270.482/0001-09,PEQUENO,São Paulo,SP,True,sexta-feira,4,3,R2
+CLI-007,Mini Mercado Raiz & Cia,LOJA_CONVENIENCIA_NATURAL,14.893.252/0001-00,PEQUENO,São Paulo,SP,True,terca-feira,4,1,R3
+CLI-008,Mini Mercado Terra Boa,LOJA_CONVENIENCIA_NATURAL,80.957.015/0001-81,PEQUENO,São Paulo,SP,True,quinta-feira,4,2,R4
+CLI-009,Equilíbrio Conveniência,LOJA_CONVENIENCIA_NATURAL,38.346.578/0001-77,PEQUENO,São Paulo,SP,True,segunda-feira,4,0,R2
+CLI-010,Casa Jardim,EMPORIO,01.031.051/0001-43,MEDIO,São Paulo,SP,True,quarta-feira,2,1,R4
+CLI-011,Casa Bom Grão,EMPORIO,76.311.656/0001-97,MEDIO,São Paulo,SP,True,segunda-feira,2,0,R1
+CLI-012,Casa Colheita Viva,EMPORIO,38.726.247/0001-62,MEDIO,São Paulo,SP,True,quinta-feira,2,0,R3
+CLI-013,Casa Verde,EMPORIO,17.810.801/0001-15,MEDIO,São Paulo,SP,True,terca-feira,2,1,R2
+CLI-014,Padaria Forno Verde,PADARIA,09.788.208/0001-91,MEDIO,São Paulo,SP,True,sexta-feira,2,0,R1
+CLI-015,Santa Clara Padaria Artesanal,PADARIA,54.353.462/0001-11,MEDIO,São Paulo,SP,True,quarta-feira,2,1,R4
+CLI-016,NutriCorp Serviços de Alimentação,REFEITORIO_CORPORATIVO,83.842.513/0001-77,GRANDE,São Paulo,SP,True,terca-feira,1,0,R2
+CLI-017,Sabor Natural Gastronomia,RESTAURANTE_REDE_ALIMENTACAO,64.005.242/0001-50,GRANDE,São Paulo,SP,True,quinta-feira,1,0,R1
+CLI-018,Hotel Vila Sustentável,HOTEL_REDE_HOTELEIRA,12.805.982/0001-78,GRANDE,São Paulo,SP,True,sexta-feira,1,0,R3

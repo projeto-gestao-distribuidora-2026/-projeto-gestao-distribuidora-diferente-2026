@@ -1,0 +1,7 @@
+fornecedor_id,nome_fantasia,municipio,uf,prazo_entrega_dias_uteis
+FORN-001,Raiz Nativa,São Paulo,SP,1
+FORN-002,EcoSabor Blends Naturais,Guarulhos,SP,2
+FORN-003,BioCereais Cooperativa,Campinas,SP,2
+FORN-004,Agroecológica Pomar Real,Jundiaí,SP,2
+FORN-005,Engenho Velho Alimentos Naturais,Ribeirão Preto,SP,3
+FORN-006,Tropicais Orgânicos S.A.,Poços de Caldas,MG,3

@@ -1,0 +1,8 @@
+* text=auto eol=lf
+
+# Os manifestos registram hashes dos arquivos publicados, incluindo as quebras de linha.
+*.csv -text
+/configuracoes/** -text
+/execucoes/** -text
+/etl/** -text
+/resultados/** -text

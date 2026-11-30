@@ -1,0 +1,4 @@
+perfil_compra,intervalo_compra_semanas,skus_por_pedido_min,skus_por_pedido_max,quantidade_min_un,quantidade_max_un,peso_carteira
+PEQUENO,4,3,5,2,6,9
+MEDIO,2,4,7,4,12,6
+GRANDE,1,6,9,6,15,3

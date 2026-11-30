@@ -1,0 +1,16 @@
+sku_id,descricao_produto,categoria,unidade_estoque,embalagem_compra,unidades_por_embalagem,custo_unitario_referencia,preco_venda_referencia,prazo_validade_dias,fornecedor_principal_id
+ORG-GRA-001,Arroz Integral Orgânico 1 kg,Grãos e básicos,UN,Fardo,10,9.5,13.25,365,FORN-003
+ORG-GRA-002,Feijão Carioca Orgânico 1 kg,Grãos e básicos,UN,Fardo,10,18.9,25.9,365,FORN-003
+ORG-BEB-001,Café Orgânico 500 g,Bebidas e infusões,UN,Caixa,10,37.1,51.99,365,FORN-006
+ORG-GRA-003,Açúcar Orgânico 1 kg,Grãos e básicos,UN,Fardo,10,5.2,7.5,730,FORN-005
+ORG-CER-001,Aveia Orgânica 500 g,Cereais e farináceos,UN,Caixa,12,8.5,12.2,180,FORN-003
+ORG-CER-002,Farinha de Mandioca Orgânica 500 g,Cereais e farináceos,UN,Fardo,20,6.8,9.8,365,FORN-001
+ORG-CER-003,Granola Orgânica 300 g,Cereais e farináceos,UN,Caixa,12,10.5,15.0,180,FORN-002
+ORG-MER-001,Mel Orgânico 300 g,Mercearia premium,UN,Caixa,12,19.5,28.5,730,FORN-005
+ORG-BEB-002,Chá Orgânico - 20 sachês,Bebidas e infusões,UN,Caixa,24,8.0,11.2,730,FORN-002
+ORG-MER-002,Cacau em Pó Orgânico 200 g,Mercearia premium,UN,Caixa,12,14.5,20.8,365,FORN-006
+ORG-BEB-003,Leite de Coco Orgânico 500 ml,Bebidas e infusões,UN,Caixa,12,12.2,17.6,365,FORN-004
+ORG-MER-003,Azeite de Oliva Extravirgem Orgânico 500 ml,Mercearia premium,UN,Caixa,12,28.2,39.5,540,FORN-004
+ORG-TEM-001,Cúrcuma Orgânica em Pó 100 g,Temperos funcionais,UN,Caixa,20,8.6,11.8,730,FORN-001
+ORG-GRA-004,Quinoa Orgânica 500 g,Grãos e básicos,UN,Fardo,10,17.5,25.0,365,FORN-003
+ORG-TEM-002,Canela Orgânica em Pó 100 g,Temperos funcionais,UN,Caixa,24,9.5,13.8,730,FORN-002
